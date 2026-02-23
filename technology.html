@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#050816" />
+  <title>Elara AI — Технологии</title>
+  <meta name="description" content="Архитектура Elara AI: локальная обработка, серверная часть, приватность, оптимизация и развитие." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="icon" href="./assets/logo.png" />
+</head>
+
+<body class="page">
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="./index.html" aria-label="Elara AI — главная">
+        <span class="brand__logo">
+          <img class="brand__img" src="./assets/logo.png" alt="" onerror="this.closest('.brand__logo').classList.add('is-fallback')" />
+          <span class="brand__fallback" aria-hidden="true">E</span>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Elara AI</span>
+          <span class="brand__tag">technology</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav__burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav__panel" data-nav>
+          <a class="nav__link" href="./index.html" data-nav-link>Главная</a>
+          <a class="nav__link" href="./features.html" data-nav-link>Возможности</a>
+          <a class="nav__link" href="./technology.html" data-nav-link>Технологии</a>
+          <a class="nav__link" href="./team.html" data-nav-link>Команда</a>
+
+          <a class="btn btn--sm btn--glow nav__cta" href="./team.html#contacts">
+            Контакты
+            <span class="btn__shine" aria-hidden="true"></span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero hero--compact">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="badge" data-reveal><span class="dot"></span> Hybrid compute • Privacy-first</div>
+          <h1 class="h1" data-reveal>Технологии <span class="grad-text">Elara AI</span></h1>
+          <p class="lead" data-reveal>
+            Осознанная архитектура: обработка на устройстве там, где это возможно, и сервер — только там, где он действительно нужен.
+          </p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--glow" href="#architecture"><span>Архитектура</span><span class="btn__shine" aria-hidden="true"></span></a>
+            <a class="btn btn--ghost" href="#privacy">Приватность</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="glass hero-card" data-reveal>
+            <div class="hero-card__title">Ключевые принципы</div>
+            <ul class="mini-list">
+              <li>Локальная обработка видеопотока</li>
+              <li>Структурирование данных вместо “сырого” видео</li>
+              <li>Контроль пользователя над сохранением фото</li>
+              <li>Оптимизация задержек в процессе</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2">Архитектура: локально + сервер</h2>
+          <p class="muted">
+            Гибридная модель позволяет держать баланс между скоростью, приватностью и качеством ответа ассистента.
+          </p>
+        </div>
+
+        <div class="diagram glass" data-reveal>
+          <div class="diagram__row">
+            <div class="diagram__node">
+              <div class="diagram__title">Device</div>
+              <div class="diagram__text muted">Camera • Detection • UI • Settings</div>
+            </div>
+            <div class="diagram__arrow" aria-hidden="true">→</div>
+            <div class="diagram__node">
+              <div class="diagram__title">Structured Data</div>
+              <div class="diagram__text muted">objects • context • user intent</div>
+            </div>
+            <div class="diagram__arrow" aria-hidden="true">→</div>
+            <div class="diagram__node">
+              <div class="diagram__title">AI / Server</div>
+              <div class="diagram__text muted">assistant • reasoning • responses</div>
+            </div>
+          </div>
+
+          <div class="diagram__footer muted">
+            Видеопоток не сохраняется. Передаётся только то, что нужно для ответа (по логике продукта).
+          </div>
+        </div>
+
+        <div class="cards-3">
+          <article class="glass card" data-reveal>
+            <h3 class="h3">На устройстве</h3>
+            <p class="muted">Распознавание и подготовка данных прямо в интерфейсе камеры, минимизируя зависимость от сети.</p>
+          </article>
+          <article class="glass card" data-reveal>
+            <h3 class="h3">На сервере</h3>
+            <p class="muted">Сложные ответы ассистента и “мозг” диалога там, где это оправдано: качество и гибкость.</p>
+          </article>
+          <article class="glass card" data-reveal>
+            <h3 class="h3">На уровне продукта</h3>
+            <p class="muted">Решаем, какие данные нужны для сценария. Стараемся не отправлять лишнее.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2">Приватность</h2>
+          <p class="muted">Приватность — часть UX. Пользователь должен понимать, что происходит с данными, и управлять этим.</p>
+        </div>
+
+        <div class="cards-2">
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Видео не сохраняется</h3>
+            <p class="muted">
+              Обработка идёт локально. Это снижает риск утечек и делает продукт честнее: нет “скрытого” хранения.
+            </p>
+          </article>
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Фото — по желанию</h3>
+            <p class="muted">
+              Сохранение фото — пользовательское действие. По умолчанию система работает без архивирования видео.
+            </p>
+          </article>
+        </div>
+
+        <div class="note glass" data-reveal>
+          <div class="note__title">Почему так важно “privacy-first”</div>
+          <div class="note__text muted">
+            Камера — самый чувствительный интерфейс. Доверие строится не словами, а архитектурой и понятными настройками.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="optimization">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2">Оптимизация и развитие</h2>
+          <p class="muted">
+            Есть небольшая задержка обработки — оптимизация продолжается. Улучшения идут по направлениям UX, скорости и стабильности.
+          </p>
+        </div>
+
+        <div class="cards-3">
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Скорость пайплайна</h3>
+            <p class="muted">Снижение задержек между кадром, детекцией и ответом ассистента.</p>
+          </article>
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Качество интерфейса</h3>
+            <p class="muted">Чёткие статусы, понятные настройки, аккуратные переходы и UX в реальном времени.</p>
+          </article>
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Готовность к девайсам</h3>
+            <p class="muted">Расширяем слой “подключаемых устройств” под будущие AR-очки и другие сценарии.</p>
+          </article>
+        </div>
+
+        <div class="cta glass" data-reveal>
+          <div class="cta__text">
+            <h2 class="h2">Познакомиться с командой</h2>
+            <p class="muted">Кто делает Elara AI и как мы к этому подходим.</p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--glow" href="./team.html#story"><span>Команда</span><span class="btn__shine" aria-hidden="true"></span></a>
+            <a class="btn btn--ghost" href="./team.html#contacts">Контакты</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">Elara AI</div>
+          <div class="footer__muted muted">© <span data-year></span> • Technology</div>
+        </div>
+        <div class="footer__right">
+          <a class="footer__link" href="./features.html">Возможности</a>
+          <a class="footer__link" href="./team.html">Команда</a>
+          <a class="footer__link" href="#top" data-scroll>Наверх</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#050816" />
+  <title>Elara AI — Команда и контакты</title>
+  <meta name="description" content="Команда Elara AI, история проекта, подход к разработке и контакты." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="icon" href="./assets/logo.png" />
+</head>
+
+<body class="page">
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="./index.html" aria-label="Elara AI — главная">
+        <span class="brand__logo">
+          <img class="brand__img" src="./assets/logo.png" alt="" onerror="this.closest('.brand__logo').classList.add('is-fallback')" />
+          <span class="brand__fallback" aria-hidden="true">E</span>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Elara AI</span>
+          <span class="brand__tag">team</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav__burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav__panel" data-nav>
+          <a class="nav__link" href="./index.html" data-nav-link>Главная</a>
+          <a class="nav__link" href="./features.html" data-nav-link>Возможности</a>
+          <a class="nav__link" href="./technology.html" data-nav-link>Технологии</a>
+          <a class="nav__link" href="./team.html" data-nav-link>Команда</a>
+
+          <a class="btn btn--sm btn--glow nav__cta" href="#contacts">
+            Контакты
+            <span class="btn__shine" aria-hidden="true"></span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero hero--compact" id="top">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="badge" data-reveal><span class="dot"></span> 4 people • engineering mindset</div>
+          <h1 class="h1" data-reveal>Команда <span class="grad-text">Elara AI</span></h1>
+          <p class="lead" data-reveal>
+            Проект разработан командой из 4 человек. Мы — студенты 2 курса Высшего Технического Колледжа города Кокшетау.
+            Делаем Elara AI как инженерную разработку и практический шаг к профессиональному уровню.
+          </p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--glow" href="#story"><span>История проекта</span><span class="btn__shine" aria-hidden="true"></span></a>
+            <a class="btn btn--ghost" href="#contacts">Контакты</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="glass hero-card" data-reveal>
+            <div class="hero-card__title">Подход</div>
+            <ul class="mini-list">
+              <li>Прагматичный продуктовый UX</li>
+              <li>Инженерная дисциплина</li>
+              <li>Privacy-first решения</li>
+              <li>Развитие от MVP к платформе</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="story">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2">История проекта</h2>
+          <p class="muted">
+            Elara AI начинался как попытка сделать AR “живым” и доступным: чтобы не требовались дорогие решения, а опыт начинался со смартфона.
+            Сейчас мы строим фундамент платформы: камера, детекция, ассистент, слой устройств.
+          </p>
+        </div>
+
+        <div class="cards-3">
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Смартфон — первый шаг</h3>
+            <p class="muted">Максимум функциональности на устройстве, чтобы продукт работал в реальных условиях.</p>
+          </article>
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Платформа, а не “демка”</h3>
+            <p class="muted">Архитектура и UX проектируются так, чтобы расширяться: режимы, устройства, сценарии.</p>
+          </article>
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Честный прогресс</h3>
+            <p class="muted">Есть задержка обработки — оптимизация продолжается. AR-очки — концепция и R&D.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="approach">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2">Подход к разработке</h2>
+          <p class="muted">То, что обычно отличает “сайт студента” от продукта: детали, логика и консистентность.</p>
+        </div>
+
+        <div class="cards-2">
+          <article class="glass card" data-reveal>
+            <h3 class="h3">UX в реальном времени</h3>
+            <p class="muted">
+              Камера и ассистент должны быть понятными: статусы, подсказки, аккуратная типографика, минимальный шум интерфейса.
+            </p>
+          </article>
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Инженерная устойчивость</h3>
+            <p class="muted">
+              Гибридные вычисления, минимизация лишнего трафика, контроль приватности — системные решения, а не “костыли”.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="people">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2">Участники</h2>
+          <p class="muted">4 роли, которые закрывают полный цикл: мобильная разработка, ML, backend и UX.</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="glass member" data-reveal>
+            <div class="member__media" data-avatar>
+              <img src="./assets/team-1.png" alt="Карабалаев Тимур" onerror="this.closest('[data-avatar]').classList.add('is-fallback')">
+              <span class="avatar__fallback" aria-hidden="true">TK</span>
+            </div>
+            <div class="member__body">
+              <div class="member__name">Карабалаев Тимур</div>
+              <div class="member__role">Flutter разработка</div>
+              <div class="member__desc muted">Клиентское приложение, UI-слой, интеграции, скорость и стабильность.</div>
+            </div>
+          </article>
+
+          <article class="glass member" data-reveal>
+            <div class="member__media" data-avatar>
+              <img src="./assets/team-2.png" alt="Курмет Нурхат" onerror="this.closest('[data-avatar]').classList.add('is-fallback')">
+              <span class="avatar__fallback" aria-hidden="true">KN</span>
+            </div>
+            <div class="member__body">
+              <div class="member__name">Курмет Нурхат</div>
+              <div class="member__role">Machine Learning</div>
+              <div class="member__desc muted">Детекция объектов, обработка данных и путь к более умному восприятию сцены.</div>
+            </div>
+          </article>
+
+          <article class="glass member" data-reveal>
+            <div class="member__media" data-avatar>
+              <img src="./assets/team-3.png" alt="Ислам" onerror="this.closest('[data-avatar]').classList.add('is-fallback')">
+              <span class="avatar__fallback" aria-hidden="true">IS</span>
+            </div>
+            <div class="member__body">
+              <div class="member__name">Ислам</div>
+              <div class="member__role">Backend</div>
+              <div class="member__desc muted">Серверная часть, API, логика запросов к ассистенту и инфраструктурные задачи.</div>
+            </div>
+          </article>
+
+          <article class="glass member" data-reveal>
+            <div class="member__media" data-avatar>
+              <img src="./assets/team-4.png" alt="Азамат" onerror="this.closest('[data-avatar]').classList.add('is-fallback')">
+              <span class="avatar__fallback" aria-hidden="true">AZ</span>
+            </div>
+            <div class="member__body">
+              <div class="member__name">Азамат</div>
+              <div class="member__role">UI/UX дизайн</div>
+              <div class="member__desc muted">Система экранов, визуальный язык и UX-консистентность продукта.</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2">Контакты</h2>
+          <p class="muted">
+            Здесь — placeholders. Подставь реальные ссылки/почту/соцсети, когда будешь готов публиковать.
+          </p>
+        </div>
+
+        <div class="cards-2">
+          <div class="glass card" data-reveal>
+            <h3 class="h3">Email</h3>
+            <p class="muted"><span class="mono">email@placeholder.com</span></p>
+            <p class="muted">Заменить на рабочую почту проекта.</p>
+          </div>
+
+          <div class="glass card" data-reveal>
+            <h3 class="h3">Соцсети / Demo</h3>
+            <p class="muted">
+              <span class="mono">https://placeholder.link</span><br>
+              <span class="mono">https://placeholder.link</span>
+            </p>
+            <p class="muted">Ссылки на GitHub, видео, лендинг, телеграм — что нужно.</p>
+          </div>
+        </div>
+
+        <div class="cta glass" data-reveal>
+          <div class="cta__text">
+            <h2 class="h2">Вернуться на главную</h2>
+            <p class="muted">Hero, как работает продукт, будущее AR и краткое резюме.</p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--glow" href="./index.html"><span>Главная</span><span class="btn__shine" aria-hidden="true"></span></a>
+            <a class="btn btn--ghost" href="#top" data-scroll>Наверх</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">Elara AI</div>
+          <div class="footer__muted muted">© <span data-year></span> • Team</div>
+        </div>
+        <div class="footer__right">
+          <a class="footer__link" href="./features.html">Возможности</a>
+          <a class="footer__link" href="./technology.html">Технологии</a>
+          <a class="footer__link" href="#top" data-scroll>Наверх</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

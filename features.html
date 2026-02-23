@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#050816" />
+  <title>Elara AI — Возможности</title>
+  <meta name="description" content="Возможности Elara AI: распознавание объектов, голосовой ассистент, подключение устройств, перспектива AR-очков." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="icon" href="./assets/logo.png" />
+</head>
+
+<body class="page">
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="./index.html" aria-label="Elara AI — главная">
+        <span class="brand__logo">
+          <img class="brand__img" src="./assets/logo.png" alt="" onerror="this.closest('.brand__logo').classList.add('is-fallback')" />
+          <span class="brand__fallback" aria-hidden="true">E</span>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Elara AI</span>
+          <span class="brand__tag">features</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav__burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav__panel" data-nav>
+          <a class="nav__link" href="./index.html" data-nav-link>Главная</a>
+          <a class="nav__link" href="./features.html" data-nav-link>Возможности</a>
+          <a class="nav__link" href="./technology.html" data-nav-link>Технологии</a>
+          <a class="nav__link" href="./team.html" data-nav-link>Команда</a>
+
+          <a class="btn btn--sm btn--glow nav__cta" href="./team.html#contacts">
+            Контакты
+            <span class="btn__shine" aria-hidden="true"></span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero hero--compact">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="badge" data-reveal><span class="dot"></span> Feature set • MVP → Product</div>
+          <h1 class="h1" data-reveal>Возможности <span class="grad-text">Elara AI</span></h1>
+          <p class="lead" data-reveal>
+            Основа платформы: распознавание объектов через камеру, голосовой ассистент, гибридная архитектура и слой подключения устройств.
+          </p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--glow" href="#features-list"><span>Список возможностей</span><span class="btn__shine" aria-hidden="true"></span></a>
+            <a class="btn btn--ghost" href="./technology.html#architecture">Архитектура</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="glass hero-card" data-reveal>
+            <div class="hero-card__title">Реализовано сейчас</div>
+            <ul class="mini-list">
+              <li>Экран камеры с распознаванием объектов</li>
+              <li>Чат с ИИ</li>
+              <li>Голосовое управление ассистентом</li>
+              <li>Настройки приложения и устройств</li>
+            </ul>
+            <div class="hero-card__hint muted">AR-очки: концепция и стадия разработки</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features-list">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2">Ключевые модули</h2>
+          <p class="muted">Каждый блок — отдельный продуктовый слой, который можно развивать независимо и масштабировать.</p>
+        </div>
+
+        <div class="cards-2">
+          <article class="glass card card--feature" data-reveal>
+            <div class="icon-badge" aria-hidden="true">01</div>
+            <h3 class="h3">Распознавание объектов</h3>
+            <p class="muted">
+              Камера → детекция → структурированные данные. Основа для подсказок, объяснений, контекстных действий и AR-сценариев.
+            </p>
+            <ul class="bullets">
+              <li>Работа в интерфейсе камеры</li>
+              <li>Формирование данных по объектам</li>
+              <li>Подготовка к наложению подсказок</li>
+            </ul>
+          </article>
+
+          <article class="glass card card--feature" data-reveal>
+            <div class="icon-badge" aria-hidden="true">02</div>
+            <h3 class="h3">Голосовой ассистент</h3>
+            <p class="muted">
+              Голосовое управление позволяет быстро получать ответы и управлять режимами. Идеально для “hands-free” сценариев.
+            </p>
+            <ul class="bullets">
+              <li>Запросы в режиме реального времени</li>
+              <li>Управление действиями голосом</li>
+              <li>Интеграция с контекстом камеры</li>
+            </ul>
+          </article>
+
+          <article class="glass card card--feature" data-reveal>
+            <div class="icon-badge" aria-hidden="true">03</div>
+            <h3 class="h3">Подключение устройств</h3>
+            <p class="muted">
+              Слой интеграции устройств: настройки, профили подключения и контроль взаимодействия (готовность к расширению).
+            </p>
+            <ul class="bullets">
+              <li>Экран настроек устройств</li>
+              <li>Параметры соединения</li>
+              <li>Дизайн под будущие девайсы</li>
+            </ul>
+          </article>
+
+          <article class="glass card card--feature" data-reveal>
+            <div class="icon-badge" aria-hidden="true">04</div>
+            <h3 class="h3">Перспектива AR-очков</h3>
+            <p class="muted">
+              Сейчас — концепция и стадия разработки. Цель — дать опыт AR через подключаемое устройство, не ломая приватность и UX.
+            </p>
+            <ul class="bullets">
+              <li>Планируемый вывод данных в “полевом” режиме</li>
+              <li>Сценарии подсказок и навигации</li>
+              <li>Единый слой управления устройствами</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="note glass" data-reveal>
+          <div class="note__title">Про производительность</div>
+          <div class="note__text muted">
+            Есть небольшая задержка обработки — оптимизация продолжается. Мы улучшаем скорость и стабильность постепенно, без “магии” и фейковых обещаний.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta glass" data-reveal>
+          <div class="cta__text">
+            <h2 class="h2">Посмотреть технологический стек</h2>
+            <p class="muted">Гибридная архитектура, приватность и логика обработки данных — на отдельной странице.</p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--glow" href="./technology.html#architecture"><span>Технологии</span><span class="btn__shine" aria-hidden="true"></span></a>
+            <a class="btn btn--ghost" href="./team.html#story">Команда</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">Elara AI</div>
+          <div class="footer__muted muted">© <span data-year></span> • Features</div>
+        </div>
+        <div class="footer__right">
+          <a class="footer__link" href="./index.html">Главная</a>
+          <a class="footer__link" href="./technology.html">Технологии</a>
+          <a class="footer__link" href="#top" data-scroll>Наверх</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

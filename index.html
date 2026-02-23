@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#050816" />
+  <title>Elara AI — доступная AR-платформа</title>
+  <meta name="description" content="Elara AI — программная платформа ИИ, анализирующая мир через камеру смартфона с перспективой подключения AR-очков." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="icon" href="./assets/logo.png" />
+</head>
+
+<body class="page">
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="./index.html" aria-label="Elara AI — главная">
+        <span class="brand__logo">
+          <img class="brand__img" src="./assets/logo.png" alt="" onerror="this.closest('.brand__logo').classList.add('is-fallback')" />
+          <span class="brand__fallback" aria-hidden="true">E</span>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Elara AI</span>
+          <span class="brand__tag">dark-tech AR platform</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav__burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav__panel" data-nav>
+          <a class="nav__link" href="./index.html" data-nav-link>Главная</a>
+          <a class="nav__link" href="./features.html" data-nav-link>Возможности</a>
+          <a class="nav__link" href="./technology.html" data-nav-link>Технологии</a>
+          <a class="nav__link" href="./team.html" data-nav-link>Команда</a>
+
+          <a class="btn btn--sm btn--glow nav__cta" href="./features.html#features-list">
+            Смотреть возможности
+            <span class="btn__shine" aria-hidden="true"></span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="section hero" id="top">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="badge" data-reveal>
+            <span class="dot"></span>
+            AI • Camera • AR-ready
+          </div>
+
+          <h1 class="h1" data-reveal>
+            Elara AI — <span class="grad-text">доступная дополненная реальность</span>
+          </h1>
+
+          <p class="lead" data-reveal>
+            Программная платформа искусственного интеллекта, которая анализирует окружающий мир через камеру смартфона
+            и разрабатывается с возможностью подключения к очкам дополненной реальности.
+          </p>
+
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--glow" href="./technology.html#architecture">
+              Как это работает
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+            <a class="btn btn--ghost" href="./team.html#story">
+              О проекте и команде
+            </a>
+          </div>
+
+          <div class="hero__meta" data-reveal>
+            <div class="meta-card">
+              <div class="meta-card__k">Локальная обработка</div>
+              <div class="meta-card__v">видео не сохраняется</div>
+            </div>
+            <div class="meta-card">
+              <div class="meta-card__k">Гибридная архитектура</div>
+              <div class="meta-card__v">device + server</div>
+            </div>
+            <div class="meta-card">
+              <div class="meta-card__k">AR-очки</div>
+              <div class="meta-card__v">концепция / R&D</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-label="Мокап интерфейса">
+          <div class="mockup" data-parallax>
+            <img class="mockup__img" src="./assets/hero-mockup.png" alt="Elara AI mockup" onerror="this.closest('.mockup').classList.add('is-fallback')" />
+            <div class="mockup__fallback" aria-hidden="true">
+              <div class="mockup__screen">
+                <div class="mockup__topbar">
+                  <span class="pill"></span><span class="pill"></span><span class="pill"></span>
+                </div>
+                <div class="mockup__content">
+                  <div class="line w-70"></div>
+                  <div class="line w-55"></div>
+                  <div class="card-mini">
+                    <div class="chip">Camera</div>
+                    <div class="chip">Detection</div>
+                    <div class="chip">Assistant</div>
+                  </div>
+                  <div class="grid-mini">
+                    <div class="tile"></div><div class="tile"></div><div class="tile"></div>
+                    <div class="tile"></div><div class="tile"></div><div class="tile"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mockup__glow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUE -->
+    <section class="section" id="value">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2">Доступная дополненная реальность</h2>
+          <p class="muted">
+            Цель Elara AI — сделать AR-технологии ближе: снизить барьер входа, упростить интеграцию и дать людям опыт “мира будущего”.
+          </p>
+        </div>
+
+        <div class="cards-3">
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Снижаем стоимость AR</h3>
+            <p class="muted">Упор на софт и смартфон как базовую платформу — меньше аппаратной зависимости, больше доступности.</p>
+          </article>
+
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Путь к AR-очкам</h3>
+            <p class="muted">Подготовка архитектуры к подключаемым устройствам. Очки — концепция и стадия разработки.</p>
+          </article>
+
+          <article class="glass card" data-reveal>
+            <h3 class="h3">Фокус на приватности</h3>
+            <p class="muted">Видео обрабатывается локально и не сохраняется. Пользователь сам решает, сохранять ли фото.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT IT DOES -->
+    <section class="section" id="what">
+      <div class="container">
+        <div class="split">
+          <div class="split__left" data-reveal>
+            <h2 class="h2">Что делает Elara AI</h2>
+            <p class="muted">
+              Платформа объединяет распознавание объектов, голосовой интерфейс и гибридные вычисления.
+              Это позволяет получать понятные данные из изображения и превращать их в ответы, подсказки и сценарии взаимодействия.
+            </p>
+
+            <ul class="checklist">
+              <li class="checklist__item">Анализ объектов через камеру смартфона</li>
+              <li class="checklist__item">ИИ-ассистент с голосовым управлением</li>
+              <li class="checklist__item">Экран камеры с распознаванием объектов</li>
+              <li class="checklist__item">Чат с ИИ + настройки приложения и устройств</li>
+            </ul>
+
+            <a class="link-arrow" href="./features.html">
+              Подробнее о возможностях <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="split__right" data-reveal>
+            <div class="gallery glass">
+              <div class="gallery__item" data-placeholder="app-1">
+                <img src="./assets/app-1.png" alt="App screen 1" onerror="this.closest('.gallery__item').classList.add('is-fallback')" />
+                <div class="ph">
+                  <div class="ph__label">/assets/app-1.png</div>
+                </div>
+              </div>
+              <div class="gallery__item" data-placeholder="app-2">
+                <img src="./assets/app-2.png" alt="App screen 2" onerror="this.closest('.gallery__item').classList.add('is-fallback')" />
+                <div class="ph">
+                  <div class="ph__label">/assets/app-2.png</div>
+                </div>
+              </div>
+              <div class="gallery__item" data-placeholder="app-3">
+                <img src="./assets/app-3.png" alt="App screen 3" onerror="this.closest('.gallery__item').classList.add('is-fallback')" />
+                <div class="ph">
+                  <div class="ph__label">/assets/app-3.png</div>
+                </div>
+              </div>
+            </div>
+            <p class="hint muted">Если изображений нет — будут аккуратные placeholders. Подставь свои PNG позже.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2">Как это работает</h2>
+          <p class="muted">
+            Локальная обработка видео + формирование данных → отправка в ИИ по необходимости. Никакой “лишней” передачи сырого видеопотока.
+          </p>
+        </div>
+
+        <div class="steps">
+          <article class="glass step" data-reveal>
+            <div class="step__n">01</div>
+            <h3 class="h3">Камера → детекция</h3>
+            <p class="muted">
+              На устройстве определяются объекты и формируются структурированные данные (классы, координаты, контекст).
+            </p>
+          </article>
+
+          <article class="glass step" data-reveal>
+            <div class="step__n">02</div>
+            <h3 class="h3">Данные → запрос к ассистенту</h3>
+            <p class="muted">
+              По необходимости данные отправляются в ИИ: ответы, подсказки и голосовое взаимодействие в реальном времени.
+            </p>
+          </article>
+
+          <article class="glass step" data-reveal>
+            <div class="step__n">03</div>
+            <h3 class="h3">Контроль пользователя</h3>
+            <p class="muted">
+              Видео не сохраняется. Фото — только по желанию пользователя. Приватность по умолчанию.
+            </p>
+          </article>
+
+          <article class="glass step" data-reveal>
+            <div class="step__n">04</div>
+            <h3 class="h3">Готовность к устройствам</h3>
+            <p class="muted">
+              Подключаемые устройства (в перспективе AR-очки) — отдельный слой интеграции и настройки.
+            </p>
+          </article>
+        </div>
+
+        <div class="note glass" data-reveal>
+          <div class="note__title">Честно про текущее состояние</div>
+          <div class="note__text muted">
+            Сейчас есть небольшая задержка обработки — оптимизация продолжается. AR-очки — концепция и стадия разработки.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUTURE -->
+    <section class="section" id="future">
+      <div class="container">
+        <div class="cta glass" data-reveal>
+          <div class="cta__text">
+            <h2 class="h2">Будущее AR-технологий</h2>
+            <p class="muted">
+              Elara AI развивает основу: камера-понимание мира, быстрый ассистент и архитектура для устройств следующего поколения.
+              Мы строим продукт прагматично: от смартфона — к подключаемым AR-решениям.
+            </p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--glow" href="./technology.html#privacy">
+              Приватность и архитектура
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+            <a class="btn btn--ghost" href="./team.html#contacts">
+              Связаться
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MINI TEAM -->
+    <section class="section" id="mini-team">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2">Команда</h2>
+          <p class="muted">Проект разработан командой из 4 человек. Мы — студенты 2 курса ВТК города Кокшетау.</p>
+        </div>
+
+        <div class="team-mini">
+          <article class="glass person" data-reveal>
+            <div class="avatar" data-avatar>
+              <img src="./assets/team-1.png" alt="" onerror="this.closest('[data-avatar]').classList.add('is-fallback')">
+              <span class="avatar__fallback" aria-hidden="true">TK</span>
+            </div>
+            <div>
+              <div class="person__name">Карабалаев Тимур</div>
+              <div class="person__role muted">Flutter разработка</div>
+            </div>
+          </article>
+
+          <article class="glass person" data-reveal>
+            <div class="avatar" data-avatar>
+              <img src="./assets/team-2.png" alt="" onerror="this.closest('[data-avatar]').classList.add('is-fallback')">
+              <span class="avatar__fallback" aria-hidden="true">KN</span>
+            </div>
+            <div>
+              <div class="person__name">Курмет Нурхат</div>
+              <div class="person__role muted">Machine Learning</div>
+            </div>
+          </article>
+
+          <article class="glass person" data-reveal>
+            <div class="avatar" data-avatar>
+              <img src="./assets/team-3.png" alt="" onerror="this.closest('[data-avatar]').classList.add('is-fallback')">
+              <span class="avatar__fallback" aria-hidden="true">IS</span>
+            </div>
+            <div>
+              <div class="person__name">Ислам</div>
+              <div class="person__role muted">Backend</div>
+            </div>
+          </article>
+
+          <article class="glass person" data-reveal>
+            <div class="avatar" data-avatar>
+              <img src="./assets/team-4.png" alt="" onerror="this.closest('[data-avatar]').classList.add('is-fallback')">
+              <span class="avatar__fallback" aria-hidden="true">AZ</span>
+            </div>
+            <div>
+              <div class="person__name">Азамат</div>
+              <div class="person__role muted">UI/UX дизайн</div>
+            </div>
+          </article>
+        </div>
+
+        <div class="center" data-reveal>
+          <a class="link-arrow" href="./team.html">
+            Читать историю и контакты <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">Elara AI</div>
+          <div class="footer__muted muted">© <span data-year></span> • Startup presentation site</div>
+        </div>
+        <div class="footer__right">
+          <a class="footer__link" href="./technology.html">Технологии</a>
+          <a class="footer__link" href="./features.html">Возможности</a>
+          <a class="footer__link" href="#top" data-scroll>Наверх</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
